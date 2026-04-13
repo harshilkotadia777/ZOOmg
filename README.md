@@ -1,2 +1,0 @@
-# ZOOmg
-Zoo management system
